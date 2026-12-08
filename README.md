@@ -50,14 +50,6 @@ Currently Exploring
 - Internet of Things (IoT)
 - System Design
 
-GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
-
 Let's Connect
 
 - 💼 LinkedIn: linkedin.com/in/ajith-kumar-r-66173b338/
