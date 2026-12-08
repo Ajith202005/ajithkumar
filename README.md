@@ -1,6 +1,6 @@
 Ajith Kumar R. 
-Software Developer | AI/ML Enthusiast | Tech Explorer
- M.Sc. Software Systems Student at PSG College of Arts & Science
+Software Developer | AI/ML Enthusiast | Tech Explorer |
+M.Sc. Software Systems Student at PSG College of Arts & Science
 
 Passionate about building real-world software solutions, exploring Artificial Intelligence, and developing innovative products.
 
@@ -36,10 +36,10 @@ Featured Projects
 
 Project : Description 
 
-🌱 Hortvise : Smart agricultural advisory application for farmers 
-🤖 Pythoware : AI-powered plant analysis and disease detection system 
-🌦️ ResiliTwin : Climate resilience platform for farmers and citizens 
-💻 Centric : Software development project used to track centric sheets 
+- 🌱 Hortvise : Smart agricultural advisory application for farmers 
+- 🤖 Pythoware : AI-powered plant analysis and disease detection system 
+- 🌦️ ResiliTwin : Climate resilience platform for farmers and citizens 
+- 💻 Centric : Software development project used to track centric sheets 
 
 Currently Exploring
 
