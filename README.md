@@ -34,12 +34,12 @@ Database & Tools
 
 Featured Projects
 
-| Project : Description |
+Project : Description 
 
-| 🌱 Hortvise : Smart agricultural advisory application for farmers |
-| 🤖 Pythoware : AI-powered plant analysis and disease detection system |
-| 🌦️ ResiliTwin : Climate resilience platform for farmers and citizens |
-| 💻 Centric : Software development project used to track centric sheets |
+🌱 Hortvise : Smart agricultural advisory application for farmers 
+🤖 Pythoware : AI-powered plant analysis and disease detection system 
+🌦️ ResiliTwin : Climate resilience platform for farmers and citizens 
+💻 Centric : Software development project used to track centric sheets 
 
 Currently Exploring
 
